@@ -6,6 +6,8 @@ title: Documentation
 
 Find out who **lost or gained access** to each Confluence space when you moved from Data Center to Cloud.
 
+*Migrating Jira too? See [Migration Permission Check for Jira](jira/).*
+
 Atlassian's migration tools copy space permissions but don't verify them afterwards. Users whose emails changed, groups that were renamed, and anonymous access that wasn't carried over all leave people locked out or let people in who shouldn't be. This app compares your Data Center permissions with what Confluence Cloud has now, space by space and person by person, and shows every difference.
 
 - [Before you start](#before-you-start)

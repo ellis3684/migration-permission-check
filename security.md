@@ -21,7 +21,7 @@ title: Security policy
 
 ## Reporting a vulnerability
 
-Email [{{ site.contact_email }}](mailto:{{ site.contact_email }}) with the subject "Security". Please include steps to reproduce. We acknowledge reports within 3 business days, keep you informed while we fix them, and credit you if you wish. Please don't publicly disclose an issue before a fix is released.
+Email [{{ site.security_email }}](mailto:{{ site.security_email }}) with the subject "Security". Please include steps to reproduce. We acknowledge reports within 3 business days, keep you informed while we fix them, and credit you if you wish. Please don't publicly disclose an issue before a fix is released.
 
 ## Fixes
 
